@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Harsh Pandey...</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E86C1&center=true&vcenter=true&width=600&lines=Java+Full+Stack+Developer;Spring+Boot+%26+Microservices;React.js+%26+Tailwind+CSS;GenAI+%26+Spring+AI+Enthusiast;DSA+%26+System+Design" alt="Typing SVG" />
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E86C1&center=true&vcenter=true&width=600&lines=Java+Full+Stack+Developer;Spring+Boot+%26+Microservices;Next.js%2C+React.js+%26+TypeScript;GenAI+%26+Spring+AI+Enthusiast;DSA+%26+System+Design" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 - 🎓 **3rd-Year B.Tech CSE Student** at Centurion University, Bhubaneswar
 - 💻 Focused on **Java Full Stack Development**
 - ⚙️ Building backend applications with **Java & Spring Boot**
-- ⚛️ Building modern frontend applications with **React**
+- ⚛️ Building modern frontend applications with **Next.js, React & TypeScript**
 - 🤖 Exploring **Generative AI & Spring AI**
 - 🧠 Strengthening **DSA & Problem Solving**
 - 🏗️ Learning **System Design** by applying it to real projects
@@ -39,6 +39,7 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
 </p>
 
 ### ⚙️ Backend Development & Frameworks
@@ -62,6 +63,7 @@
 
 ### ⚛️ Frontend Development
 <p align="left">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
