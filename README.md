@@ -116,6 +116,7 @@ Backend
  └──Node and Express Js
 
 FrontEnd
+ ├── Next Ja
  ├── React
  └──Html,Css
  └──Tailwind
