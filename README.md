@@ -169,7 +169,7 @@ System Design
 
 ## 💡 Ask Me About
 
-`Java` `Spring Boot` `React` `REST APIs` `MySQL` `GenAI` `Spring AI` `DSA` `Full Stack Development`
+`Java` `Spring Boot` `React` `REST APIs` `MySQL` `GenAI` `Spring AI` `DSA` `Full Stack Development` `Node js` `Mern Stack Development` `Java Script & Type Script` 
 
 ---
 
